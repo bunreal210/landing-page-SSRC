@@ -7,7 +7,7 @@ const CLUB_CONFIG = {
   school: "Trường THPT Bắc Đông Quan",
   address: "Số 26, đường Nguyễn Văn Năng, xã Đông Hưng, tỉnh Hưng Yên",
   slogan: "Khơi Nguồn Sáng Tạo – Chinh Phục Công Nghệ",
-  email: "bdq.stemlab@gmail.com",
+  email: "infor@bssrc.pcv.io.vn",
   phone: "098 455 2238",
   fanpageUrl: "https://www.facebook.com/bdq.ssrc",
   fanpageName: "Câu lạc bộ Nghiên cứu khoa học, STEM và Robotics trường THPT Bắc Đông Quan",
