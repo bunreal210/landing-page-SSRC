@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://bssrc.pcv.io.vn/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bssrc.pcv.io.vn/assets/images/logo.png</image:loc>
+      <image:title>Logo CLB BSSRC - THPT Bắc Đông Quan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bssrc.pcv.io.vn/assets/images/ngayhoistem.jpg</image:loc>
+      <image:title>Hoạt động Ngày hội STEM CLB BSSRC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bssrc.pcv.io.vn/assets/images/dashboard_student.png</image:loc>
+      <image:title>Hệ thống quản lý phòng thực hành STEM - pttp.id.vn</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bssrc.pcv.io.vn/assets/images/chetaorobot.jpg</image:loc>
+      <image:title>Hoạt động chế tạo Robot STEM CLB BSSRC</image:title>
+    </image:image>
+  </url>
+</urlset>
